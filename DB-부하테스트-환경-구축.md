@@ -11,15 +11,12 @@
 > 
 - 위 사이트에서 Docker Desktop을 설치하면 됨
 
-<aside>
-💡
 
-**버그**
+
+### 버그
 
 installer를 설치 후 installer 파일을 클릭하면 
 
 `For security reasons C:\ProgramData\DockerDesktop must be owned by an elevated account` 
 
 이런식으로 버그가 뜨는데, 이를 해결하기 위해서는 해당 폴더를 지워주고, 관리자 권한으로 실행한 PowerShell에 접속해서 새로 저 폴더를 해당 위치에 만들어주면 된다
-
-</aside>
