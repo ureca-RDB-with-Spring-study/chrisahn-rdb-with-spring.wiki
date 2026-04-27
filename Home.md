@@ -1,2 +1,1 @@
-Welcome to the chrisahn-rdb-with-spring wiki!
-/[text](url)
+RDB with Spring 스터디
